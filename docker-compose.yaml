@@ -1,0 +1,10 @@
+services:
+  duckdb:
+    image: duckdb/duckdb:latest
+    container_name: dabd-duckdb
+    working_dir: /workspace
+    volumes:
+      - ./data:/workspace/data
+      - ./database:/workspace/database
+    stdin_open: true
+    tty: true
