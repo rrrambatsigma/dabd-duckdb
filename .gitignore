@@ -31,7 +31,8 @@ database/*.duckdb.wal
 # ==========================================
 # Benchmark Results (Generated)
 # ==========================================
-results/
+results/*
+!results/benchmark_results.csv
 benchmark_results/
 *.log
 
